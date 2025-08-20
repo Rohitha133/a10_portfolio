@@ -1,0 +1,14 @@
+header{
+    background-color: #edf6f9;
+}
+p{
+    color: #006d77;
+    font-weight: 700;
+}
+img{
+    height:70px;
+}
+a:hover{
+    background-color: #006d77;
+    border-radius: 10px;
+}

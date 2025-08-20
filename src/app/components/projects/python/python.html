@@ -1,0 +1,15 @@
+<div class="flex justify-end">
+    <button class="text-2xl hover:text-white hover:font-bold">
+        <a routerLink="/projects">>>Back to Projects</a>
+    </button> 
+</div>
+<div class="grid grid-cols-3 py-4 my-4 gap-15">
+    @for(p of proj;track p)
+    {
+        <img src="{{p.src}}" alt="t1">
+        <h2 class="text-center text-2xl">{{p.name}}</h2>
+        <button class="text-xl text-white  hover:text-black hover:font-bold">
+            <a href={{p.url}} target="_blank">Check code</a>
+        </button>
+    }
+</div>

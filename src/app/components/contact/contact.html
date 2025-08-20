@@ -1,0 +1,26 @@
+<div class="border border-white shadow shadow-white rounded-3xl gap-5 flex flex-col p-10 my-6">
+    <h2 class="text-5xl text-white text-center">
+         Contact Me
+    </h2>
+    <form class="flex flex-col gap-5" #myForm="ngForm" (submit)="onSubmit($event,myForm)">
+        <div>
+            <input type="text" placeholder="Enter name" name="na" ngModel class="border border-white rounded-2xl w-full px-2 py-3 text-2xl focus:border-white focus:outline-white" required minlength="3" pattern="[A-Za-z]{3,}" [(ngModel)]="a1"/>
+            <p class="text-red-700" *ngIf="myForm.form.controls['na']?.touched && myForm.form.controls['na']?.errors?.['required']">Name required</p>
+            <p class="text-red-700" *ngIf="myForm.form.controls['na']?.touched && myForm.form.controls['na']?.errors?.['minlength']">Minimum 3 characters required</p>
+
+        </div>
+        <div>
+            <input type="text" placeholder="Enter email" name="em" ngModel class="border border-white rounded-2xl w-full px-2 py-3 text-2xl focus:border-white focus:outline-white" required [(ngModel)]="a2"/>
+            <p class="text-red-500" *ngIf="myForm.form.controls['em']?.touched && myForm.form.controls['em']?.errors?.['required']">Mail is required</p>
+            
+        </div>
+        <div>
+            <textarea placeholder="Enter message" name="msg" ngModel class="resize-none border border-white rounded-2xl w-full px-2 py-3 text-2xl focus:border-white focus:outline-white" [(ngModel)]="a3"></textarea>
+        </div>
+        <button class="text-2xl text-white  py-4 rounded-2xl hover:bg-gray-600" (click)="send()">Get in Touch</button>
+        @if(tq)
+        {
+            <p>Thank you!!!</p>
+        }
+    </form>
+</div>

@@ -1,0 +1,10 @@
+<div>
+    <h2 class="my-10 text-5xl text-bold text-center text-white">Skills</h2>
+    <div class="grid grid-cols-4 py-4 my-4 gap-15">
+     @for(a of arr;track a)
+        {
+            <h2 class="text-center text-2xl">{{a.name}}</h2>
+            <img src="{{a.src}}" alt="t1">
+        }
+    </div>
+</div>
